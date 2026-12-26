@@ -17,7 +17,7 @@ Wanting the hello without the pin is reasonable. "I'm around this weekend" and "
 
 ## What does each app show your friends?
 
-This table reflects each company's own pages as they stood in November and December 2026.
+This table reflects each company's own pages as they stood in November and December 2026. The Instagram row comes from its August 2025 launch announcement, so check the app for anything newer.
 
 | App | What friends can see | When it's visible |
 |---|---|---|
