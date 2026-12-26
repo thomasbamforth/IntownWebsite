@@ -17,19 +17,17 @@ Wanting the hello without the pin is reasonable. "I'm around this weekend" and "
 
 ## What does each app show your friends?
 
-This table reflects each company's own pages as they stood in November and December 2026. Where a page doesn't say how precise the location is, the table says so.
+This table reflects each company's own pages as they stood in November and December 2026.
 
-| App | What friends can see | When it's visible | Is precision explained? |
-|---|---|---|---|
-| Find My | Your place on a map, with [directions to you](https://support.apple.com/en-qa/guide/iphone/ipha24eb4a37/ios) | While you share. A [one-time share](https://support.apple.com/en-us/105104) shows only that spot and doesn't follow you | Not on the pages we read |
-| Google Maps | Your [recent location, name, photo and battery level](https://support.google.com/maps/answer/15437054?hl=en&co=GENIE.Platform%3DAndroid) | For the time you choose, even when you aren't using Google apps | Not on the page we read |
-| Snap Map | Your location, for [friends you've both added](https://values.snap.com/privacy/privacy-by-product) and chosen to share with | Until you haven't opened the app for 24 hours, unless you share live location indefinitely | Not on the pages we read |
-| Instagram map | Your [last active location](https://about.fb.com/news/2025/08/new-instagram-features-help-you-connect/), for the followers you follow back that you choose | Updates when you open or return to the app | Not in the announcement we read |
-| InTown | An approximate distance, never exact coordinates or an address | Unless you turn on ghost mode, which hides you | Yes: an approximate distance |
+| App | What friends can see | When it's visible |
+|---|---|---|
+| Find My | Your place on a map, with [directions to you](https://support.apple.com/en-qa/guide/iphone/ipha24eb4a37/ios) | While you share. A [one-time share](https://support.apple.com/en-us/105104) shows only that spot and doesn't follow you |
+| Google Maps | Your [recent location, name, photo and battery level](https://support.google.com/maps/answer/15437054?hl=en&co=GENIE.Platform%3DAndroid) | For the time you choose, even when you aren't using Google apps |
+| Snap Map | Your location, for [friends you've both added](https://values.snap.com/privacy/privacy-by-product) and chosen to share with | Until you haven't opened the app for 24 hours, unless you share live location indefinitely |
+| Instagram map | Your [last active location](https://about.fb.com/news/2025/08/new-instagram-features-help-you-connect/), for the followers you follow back that you choose | Updates when you open or return to the app |
+| InTown | An approximate distance, never exact coordinates or an address | Unless you turn on ghost mode, which hides you |
 
 InTown is our app, so weigh that last row accordingly.
-
-The useful pattern is in the last column. Most of these pages explain **who** can see you and **when**. They say much less about **how closely**. If a page doesn't tell you, assume friends may see a specific spot until you've checked on a friend's phone.
 
 ## Can I make any app use my approximate location?
 
