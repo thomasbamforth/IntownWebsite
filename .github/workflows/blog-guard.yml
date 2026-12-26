@@ -1,8 +1,8 @@
 name: Blog agent guard
-# Runs the checker from the default branch, so a pull request cannot loosen its own
-# rules. The pull request is only read as data; nothing in it is executed.
+# Runs the checker from the base branch, so editing the checker in a pull request does
+# not loosen it. A pull request that edits this workflow file must be reviewed by a person.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened]
 permissions:
   contents: read
@@ -13,6 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.event.pull_request.base.sha }}
           fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-python@v5
