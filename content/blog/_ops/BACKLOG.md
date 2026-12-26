@@ -18,8 +18,8 @@ The original three posts make claims without sources.
 
 | Question to answer | Reader | Angle others miss | Status |
 |---|---|---|---|
-| How can I tell when friends are nearby without sharing my exact location? | Wants the benefit, wary of tracking | Compare what each app actually reveals: exact pin, area or distance. One table from each product's own help pages, covering Find My, Snap Map, Instagram Map and InTown | next |
-| How do I stop sharing my location without anyone knowing? | Socially anxious sharers | What each app does and does not tell the other person, by app and system version | queued |
+| How can I tell when friends are nearby without sharing my exact location? | Wants the benefit, wary of tracking | Compare what each app actually reveals: exact pin, area or distance. One table from each product's own help pages, covering Find My, Snap Map, Instagram Map and InTown | live: friends-nearby-without-exact-location |
+| How do I stop sharing my location without anyone knowing? | Socially anxious sharers | What each app does and does not tell the other person, by app and system version | next |
 | How do I find out which friends live in a city I'm visiting or moving to? | Travelers and movers | Step by step for contacts, Facebook and Instagram, plus a message to send | queued |
 | How do I see friends on a short trip home without overcommitting? | Visiting their hometown for a few days | A who, when and where plan for a short stay, with messages for the people you can and cannot see | queued |
 | How do I say no when a friend asks for my location? | On the fence about sharing | Copyable replies by situation, lighter options to offer instead, and when sharing is a good idea | queued |
