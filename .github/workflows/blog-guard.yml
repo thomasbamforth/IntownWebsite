@@ -1,0 +1,27 @@
+name: Blog agent guard
+# Runs the checker from the default branch, so a pull request cannot loosen its own
+# rules. The pull request is only read as data; nothing in it is executed.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+jobs:
+  guard:
+    if: startsWith(github.head_ref, 'agent/')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r scripts/requirements-blog.txt
+      - name: Check the change
+        env:
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          git fetch origin "refs/pull/${PR}/head:refs/remotes/origin/pr-head"
+          python3 scripts/check_blog_pr.py --base HEAD --head origin/pr-head
