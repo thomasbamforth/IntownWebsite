@@ -1,0 +1,6 @@
+# Keep source files out of the published site. Without this, GitHub Pages also
+# publishes content/blog/*.md as duplicate copies of every blog post.
+exclude:
+  - content
+  - scripts
+  - package.json
