@@ -23,6 +23,7 @@ jobs:
       - name: Check the change
         env:
           PR: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
           git fetch origin "refs/pull/${PR}/head:refs/remotes/origin/pr-head"
-          python3 scripts/check_blog_pr.py --base HEAD --head origin/pr-head
+          python3 scripts/check_blog_pr.py --base HEAD --head "$HEAD_SHA"
