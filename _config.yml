@@ -4,3 +4,4 @@ exclude:
   - content
   - scripts
   - package.json
+  - archive

@@ -43,7 +43,7 @@ Q: Can my friends see exactly where I am?
 A: No. InTown shows your friends that you are within a radius you control — not your precise address or GPS coordinates. See: https://intownsocial.com/blog/privacy-first-location-sharing.html
 
 Q: How do I stop sharing my location?
-A: Tap the pause button on the home screen. When paused, you are invisible to all friends. No data is stored after you pause.
+A: Tap the pause button on the home screen. When paused, you are invisible to all friends.
 
 Q: What is InTown best for?
 A: Spontaneous meetups, reconnecting with friends passing through your city, festival/event group coordination, and road trip convoys. See: https://intownsocial.com/#use-cases and https://intownsocial.com/blog/spontaneous-meetups.html
