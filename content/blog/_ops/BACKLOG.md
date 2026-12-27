@@ -10,9 +10,10 @@ The original three posts make claims without sources.
 
 | Post | What to fix | Status |
 |---|---|---|
-| spontaneous-meetups | "Science backs it up" cites nothing. Find the research or cut the claim. | next |
-| privacy-first-location-sharing | Remove data-handling claims not in FACTS.md. | queued |
-| reconnecting-with-old-friends | Remove "early InTown users report". Source or cut the network-decay and "half the time" claims. | queued |
+| privacy-first-location-sharing | Moved first: it contradicts FACTS.md on the topic readers worry about most. Remove every data-handling claim, "friend groups", "a few city blocks" (the radius is 0.5 to 5 miles) and "followed and follow you back" (it is mutual phone contacts). Do not promise "two taps". Pull request 25 fixes only part of this. If 25 is still open, do the next row first so the two do not conflict. | next |
+| spontaneous-meetups | "Science backs it up" and "Memory researchers have found" cite nothing. Find the research or cut the claims, and soften the title if the evidence does not support "better". The new exact-location post links here. | queued |
+| reconnecting-with-old-friends | Remove "early InTown users report". Source or cut the network-decay and "half the time" claims. Also "a few blocks" and the unsourced "reply bias" section. | queued |
+| friends-nearby-without-exact-location | Light fix, not urgent. The Snap Map cell "Until you haven't opened the app for 24 hours" is hard to read. The table leaves out small apps with the same promise as InTown, such as ANEAR, so it flatters us. Fix the cell; the new "Which apps tell me" topic covers the rest. | queued |
 
 ## New posts
 
@@ -20,6 +21,7 @@ The original three posts make claims without sources.
 |---|---|---|---|
 | How can I tell when friends are nearby without sharing my exact location? | Wants the benefit, wary of tracking | Compare what each app actually reveals: exact pin, area or distance. One table from each product's own help pages, covering Find My, Snap Map, Instagram Map and InTown | live: friends-nearby-without-exact-location |
 | How do I stop sharing my location without anyone knowing? | Socially anxious sharers | What each app does and does not tell the other person, by app and system version | next |
+| Which apps tell me when friends are nearby? | Wants a heads-up, ready to pick an app | A fair comparison of small friend-alert apps (InTown, ANEAR, WhosClose, others): what each one alerts on, what friends see, platforms, and whether it is still updated. Say when a rival fits better. Do not repeat the settings steps in the exact-location post; link to it | queued |
 | How do I find out which friends live in a city I'm visiting or moving to? | Travelers and movers | Step by step for contacts, Facebook and Instagram, plus a message to send | queued |
 | How do I see friends on a short trip home without overcommitting? | Visiting their hometown for a few days | A who, when and where plan for a short stay, with messages for the people you can and cannot see | queued |
 | How do I say no when a friend asks for my location? | On the fence about sharing | Copyable replies by situation, lighter options to offer instead, and when sharing is a good idea | queued |
@@ -48,6 +50,19 @@ Leads for the writer, not evidence. Open every page again before citing it. "Tit
 - Friend in town: new but last. No result asked this exact question, so demand is unproven. Drop it if later research finds none.
 - Not added: "how to make friends in a new city" (large publishers and Bumble fill the results, and it is about strangers) and an Instagram Map how-to (well covered by news sites; it belongs in the "next" table).
 - App Store results for "friends in town" include Treetop, Reunite, Who's in town?, WhereAbouts and Dipity (titles only). Check their own listings for the "next" post.
+
+## Weekly review, 2026-12-27
+
+No Search Console or Bing export was available, so nothing here was ordered by clicks or impressions. The changes rest on reading the live posts and a spot check from one search tool. Leads, not evidence.
+
+- Spot check: intownsocial.com did not appear for any of the 8 queries below. One post was a day old, so this says little about it. A search limited to our site returned only the homepage.
+- Privacy post moved to first refresh: checked against FACTS.md, it has more wrong than the data-handling lines.
+- Added "Which apps tell me when friends are nearby?": the results for the first query below are mostly App Store listings (ANEAR, WhosClose, Proximity Chat), with no current comparison in the titles. [ANEAR's listing](https://apps.apple.com/ca/app/anear/id6752025627) offers alerts when friends are nearby or in your city with no exact location, close to our own pitch. Demand is unmeasured. Drop it if a good current comparison turns up.
+- "Stop sharing" stays next: the pages opened disagree. [Yahoo](https://www.yahoo.com/lifestyle/quietly-turn-off-iphone-location-140000569.html) says the text thread shows a note when you stop sharing with one person. [AirDroid](https://www.airdroid.com/location-tracking/stop-sharing-location-without-them-knowing/) says no notice is sent but the person may see it later. Neither gives system versions. Settling that is the angle.
+- Zenly stays low: the results are still directories, and pages by rival apps such as Life360 and iSharing.
+- Name clash: a 2008 Facebook app was also called InTown, and an unrelated "InTown: Local Matters" shows up in results. Write "InTown, the app that tells you when friends are nearby" on first mention.
+- Nothing dropped: no topic has enough data to judge yet.
+- Sameness: only one agent post exists, too few to judge. Do not reuse its shape (three options, comparison table, settings steps, copyable texts) in the next post by default.
 
 ## Queries to watch
 
