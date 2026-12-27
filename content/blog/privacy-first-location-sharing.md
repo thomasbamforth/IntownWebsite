@@ -35,12 +35,6 @@ InTown never shares your location without your explicit action. You are always i
 
 Pausing is a first-class feature, not an afterthought. It's available from the home screen in two taps.
 
-## What We Don't Store
-
-We don't build a location history. InTown is designed for presence awareness, not movement tracking. We don't create logs of where you've been, heatmaps of your patterns, or records that could be used to reconstruct your routine over time.
-
-Your location data is used in the moment to determine proximity — and then discarded.
-
 ## Who Can See You
 
 Only mutual connections — people you've both followed and who follow you back — can see your proximity. You can't be discovered by strangers.
@@ -49,7 +43,7 @@ Only mutual connections — people you've both followed and who follow you back 
 
 To use InTown, you do have to share something about your location with people you trust. That's the value exchange, and we're not going to pretend otherwise. Social proximity-awareness requires some form of location signal.
 
-What we can promise is that we've worked to minimize what that signal reveals, maximize your control over it, and eliminate the data collection practices that have made other location-sharing products feel invasive.
+What we can promise is that we've worked to minimize what that signal reveals to friends and maximize your control over it.
 
 ---
 

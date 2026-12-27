@@ -5,7 +5,7 @@ The only product claims a blog agent may make. Agents cannot edit this file. If 
 ## Approved
 
 Confirmed by Thomas on 2026-12-26:
-- InTown is live on iPhone and Android.
+- InTown is live on the App Store for iPhone.
 - You choose a sharing radius between 0.5 and 5 miles.
 - Friends see an approximate distance, never exact coordinates or an address.
 
@@ -20,8 +20,8 @@ From the privacy policy, App Store listing and homepage:
 
 ## Not approved, never state
 
-- Any user count, city count, app rating or testimonial.
-- "No location history", "we discard your location", "we don't collect data" or anything similar. The site, privacy policy and App Store label disagree, and this is waiting on Thomas.
+- Any user count, city count, app rating or testimonial. The homepage shows some; posts do not repeat them.
+- "No location history", "we discard your location", "we don't collect data" or anything similar. Thomas decided on 2026-12-27 that the site does not make this claim.
 - Anything users "say", "report" or "love". There is no survey or interview data.
 - Friend groups with separate visibility. It appears in an old post but not in the privacy policy.
 - Features, dates, prices or partnerships not listed above.
@@ -29,4 +29,4 @@ From the privacy policy, App Store listing and homepage:
 ## Links
 
 - App Store: https://apps.apple.com/us/app/intown-social/id6756504466
-- Google Play: not supplied yet. Mention Android, but do not guess a link.
+- Google Play: removed from the site for now (Thomas, 2026-12-27). Do not say InTown is on Android or link to Google Play. Writing about Android phone settings is fine.
