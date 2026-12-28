@@ -2,7 +2,7 @@
 
 Agents keep this current. Order is priority. No search volumes are listed because none have been measured yet; reorder once Search Console has data.
 
-Status: next, queued, live, dropped (with a reason).
+Status: next, queued, on hold (with what it waits for), live, dropped (with a reason).
 
 ## Refresh first
 
@@ -10,22 +10,22 @@ The original three posts make claims without sources.
 
 | Post | What to fix | Status |
 |---|---|---|
-| privacy-first-location-sharing | Moved first: it contradicts FACTS.md on the topic readers worry about most. Remove every data-handling claim, "friend groups", "a few city blocks" (the radius is 0.5 to 5 miles) and "followed and follow you back" (it is mutual phone contacts). Do not promise "two taps". Pull request 25 fixes only part of this. If 25 is still open, do the next row first so the two do not conflict. | next |
-| spontaneous-meetups | "Science backs it up" and "Memory researchers have found" cite nothing. Find the research or cut the claims, and soften the title if the evidence does not support "better". The new exact-location post links here. | queued |
+| spontaneous-meetups | "Science backs it up" and "Memory researchers have found" cite nothing. Find the research or cut the claims, and soften the title if the evidence does not support "better". It ends on a download pitch: give the reader one message to send a friend today. The exact-location post links here. | next |
+| privacy-first-location-sharing | Worst post on the site: it contradicts FACTS.md on the topic readers worry about most. Remove every data-handling claim, "friend groups", "a few city blocks" (the radius is 0.5 to 5 miles) and "followed and follow you back" (it is mutual phone contacts). Do not promise "two taps". Pull request 25 removes the "What We Don't Store" section but leaves "no record is kept" and "never stored". Goes first as soon as 25 is merged or closed. | on hold: pull request 25 edits the same file |
 | reconnecting-with-old-friends | Remove "early InTown users report". Source or cut the network-decay and "half the time" claims. Also "a few blocks" and the unsourced "reply bias" section. | queued |
-| friends-nearby-without-exact-location | Light fix, not urgent. The Snap Map cell "Until you haven't opened the app for 24 hours" is hard to read. The table leaves out small apps with the same promise as InTown, such as ANEAR, so it flatters us. Fix the cell; the new "Which apps tell me" topic covers the rest. | queued |
+| friends-nearby-without-exact-location | Light fix, not urgent. The Snap Map cell "Until you haven't opened the app for 24 hours" is hard to read. The table leaves out small apps with the same promise as InTown, such as ANEAR, so it flatters us. Fix the cell; the new "Which apps tell me" topic covers the rest. It also closes on settings and privacy questions, so the messages to send a friend get lost in the middle. End on one of them. | queued |
 
 ## New posts
 
 | Question to answer | Reader | Angle others miss | Status |
 |---|---|---|---|
 | How can I tell when friends are nearby without sharing my exact location? | Wants the benefit, wary of tracking | Compare what each app actually reveals: exact pin, area or distance. One table from each product's own help pages, covering Find My, Snap Map, Instagram Map and InTown | live: friends-nearby-without-exact-location |
-| How do I stop sharing my location without anyone knowing? | Socially anxious sharers | What each app does and does not tell the other person, by app and system version | next |
-| Which apps tell me when friends are nearby? | Wants a heads-up, ready to pick an app | A fair comparison of small friend-alert apps (InTown, ANEAR, WhosClose, others): what each one alerts on, what friends see, platforms, and whether it is still updated. Say when a rival fits better. Do not repeat the settings steps in the exact-location post; link to it | queued |
+| Which apps tell me when friends are nearby? | Wants a heads-up, ready to pick an app | A fair comparison of small friend-alert apps (InTown, ANEAR, WhosClose, others): what each one alerts on, what friends see, platforms, and whether it is still updated. Say when a rival fits better. Do not repeat the settings steps in the exact-location post; link to it | next |
 | How do I find out which friends live in a city I'm visiting or moving to? | Travelers and movers | Step by step for contacts, Facebook and Instagram, plus a message to send | queued |
 | How do I see friends on a short trip home without overcommitting? | Visiting their hometown for a few days | A who, when and where plan for a short stay, with messages for the people you can and cannot see | queued |
-| How do I say no when a friend asks for my location? | On the fence about sharing | Copyable replies by situation, lighter options to offer instead, and when sharing is a good idea | queued |
 | What should I text a friend I haven't spoken to in years? | Anyone nervous about reaching out | Copyable messages by situation, with research on how reaching out is received | queued |
+| How do I say no when a friend asks for my location? | On the fence about sharing | Copyable replies by situation, lighter options to offer instead, and when sharing is a good idea | queued |
+| How do I stop sharing my location without anyone knowing? | Socially anxious sharers | What each app does and does not tell the other person, by app and system version | on hold: drafted in pull request 29, closed so a different topic goes first. Do not rewrite or reopen it until a post about meeting up is live |
 | What replaced Zenly? Alternatives by what you used it for | Former Zenly users | Sort by live map, family safety or meeting up; say plainly when InTown is the wrong fit | queued |
 | Why does Find My show a friend's location as approximate? | iPhone users reading a circle on a map | Separate a weak signal from a deliberate setting, from Apple's own pages. Link to the exact-location post, do not repeat it | queued |
 | How do I keep college friends after graduation? | Recent grads | A light routine for friends spread over several cities | queued |
@@ -63,6 +63,19 @@ No Search Console or Bing export was available, so nothing here was ordered by c
 - Name clash: a 2008 Facebook app was also called InTown, and an unrelated "InTown: Local Matters" shows up in results. Write "InTown, the app that tells you when friends are nearby" on first mention.
 - Nothing dropped: no topic has enough data to judge yet.
 - Sameness: only one agent post exists, too few to judge. Do not reuse its shape (three options, comparison table, settings steps, copyable texts) in the next post by default.
+
+## Weekly review, 2026-12-28
+
+One day after the last review, and still no Search Console or Bing export, so nothing here is ordered by clicks or impressions. Leads, not evidence. Where this disagrees with older notes above, follow this section.
+
+- Spot check, one search tool: intownsocial.com did not appear for any of the 8 queries below. A search limited to our site returned only the homepage. That does not show whether Google has indexed the posts.
+- "Which apps tell me when friends are nearby?" is next. One search for a comparison of these apps found none, only pages about family trackers. Checked today: [ANEAR](https://apps.apple.com/us/app/anear/id6752025627) is free, iPhone only, and promises alerts without exact location. [WhosClose](https://apps.apple.com/de/app/whosclose/id6458876629) was updated this month on the German store, but its US link returned 404. The US link for Knowhere also returned 404. Confirm each app is available in the US before including it.
+- Friends in a city: stays second. The results are mostly about meeting strangers, so a post about people you already know would stand apart.
+- "Stop sharing" is on hold, so do not write another version. When it returns, start from [Apple's page](https://support.apple.com/en-us/HT212023): a search excerpt says a person is not notified when you stop sharing in Find My. The page was not opened.
+- "Say no" moved below the texting topic so privacy posts are spread out. The search found no copyable replies, so the angle holds.
+- Text a friend: large publishers fill the results for reconnecting with old friends. Only messages by situation, tied to a time and place, would add anything.
+- Sameness: one agent post is live, too few to judge. "Which apps" is close to it in subject and could repeat its table. Lead with which app suits which reader.
+- Nothing dropped: no topic has enough data to judge yet.
 
 ## Queries to watch
 
