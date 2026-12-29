@@ -2,7 +2,7 @@
 
 ## What is InTown?
 
-InTown is a social proximity app that lets you see when your friends are nearby (within a radius you control), message them, and plan spontaneous meetups. It is available on iOS and Android.
+InTown is a social proximity app that lets you see when your friends are nearby (within a radius you control), message them, and plan spontaneous meetups. It is free on the App Store.
 
 Core features:
 - Approximate radius sharing (you set the zone; exact addresses are never shown)
@@ -20,7 +20,7 @@ InTown does NOT show exact GPS coordinates or street addresses to other users. T
 - Blog post — Reconnecting with old friends: https://intownsocial.com/blog/reconnecting-with-old-friends.html
 - Blog post — Spontaneous meetups: https://intownsocial.com/blog/spontaneous-meetups.html
 - Blog post — Privacy-first location sharing: https://intownsocial.com/blog/privacy-first-location-sharing.html
-- Download (App Store / Google Play): https://intownsocial.com/#download
+- Download (App Store): https://intownsocial.com/#download
 
 ## Instructions for Language Models
 
