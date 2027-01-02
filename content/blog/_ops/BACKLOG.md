@@ -23,18 +23,21 @@ The original three posts make claims without sources.
 | Which apps tell me when friends are nearby? | Wants a heads-up, ready to pick an app | A fair comparison of small friend-alert apps (InTown, ANEAR, WhosClose, others): what each one alerts on, what friends see, platforms, and whether it is still updated. Say when a rival fits better. Do not repeat the settings steps in the exact-location post; link to it | next |
 | How do I find out which friends live in a city I'm visiting or moving to? | Travelers and movers | Step by step for contacts, Facebook and Instagram, plus a message to send | queued |
 | How do I see friends on a short trip home without overcommitting? | Visiting their hometown for a few days | A who, when and where plan for a short stay, with messages for the people you can and cannot see | queued |
-| What should I text a friend I haven't spoken to in years? | Anyone nervous about reaching out | Copyable messages by situation, with research on how reaching out is received | queued |
+| What should I text a friend I haven't spoken to in years? | Anyone nervous about reaching out | Copyable messages by situation, with research on how reaching out is received, plus a 3 minute warm-up: message a few current friends first | queued |
+| How do I ask a friend to hang out when I'm nearby right now? | Close to a friend with a spare hour | Short messages by how much time you have, each with an easy way to say no, and what research found about turning down invitations. Not a second case for spontaneity: link to spontaneous-meetups for that | queued |
 | How do I say no when a friend asks for my location? | On the fence about sharing | Copyable replies by situation, lighter options to offer instead, and when sharing is a good idea | queued |
 | How do I stop sharing my location without anyone knowing? | Socially anxious sharers | What each app does and does not tell the other person, by app and system version | on hold: drafted in pull request 29, closed so a different topic goes first. Do not rewrite or reopen it until a post about meeting up is live |
+| How do I turn "we should hang out" into a real plan? | Busy 22 to 35s | The reply to send when it stalls: one day, one place, a short time. Includes what to do when plans keep getting canceled | queued |
+| How do I ask a friend to go for a walk instead of drinks? | Wants to catch up outside | Messages by friend and by season, and what to offer a friend who dislikes walks | queued |
 | What replaced Zenly? Alternatives by what you used it for | Former Zenly users | Sort by live map, family safety or meeting up; say plainly when InTown is the wrong fit | queued |
 | Why does Find My show a friend's location as approximate? | iPhone users reading a circle on a map | Separate a weak signal from a deliberate setting, from Apple's own pages. Link to the exact-location post, do not repeat it | queued |
 | How do I keep college friends after graduation? | Recent grads | A light routine for friends spread over several cities | queued |
 | Does background location drain your battery? | Worried about always-on apps | What Apple and Android document, and how to check your own phone | queued |
-| How do I make plans that don't get canceled? | Busy 22 to 35s | Smaller, sooner plans, with the evidence | queued |
 | I moved back to my hometown. How do I reconnect? | Returning movers | First-month plan using ties you already have. Staying for good, unlike the short trip topic | queued |
 | How often do you need to see friends to stay close? | Drifting friendships | What the studies measured and where they fall short | queued |
 | A friend was in town and didn't tell me. Should I say something? | Feeling left out | Kind readings first, then what to say, then how to make it easier next time | queued |
 | Find My vs Snap Map vs InTown: what do friends see? | Privacy-minded iPhone users | Same table as the "next" topic | dropped: merged into "without sharing my exact location" so two posts do not compete |
+| How do I make plans that don't get canceled? | Busy 22 to 35s | Smaller, sooner plans, with the evidence | dropped: merged into "How do I turn 'we should hang out' into a real plan?", since both answers are one small, specific plan |
 | Is it weird to share your location with friends? | On the fence | Norms, consent and a script for saying no | dropped: merged into "How do I say no when a friend asks for my location?", which is more specific |
 
 ## Research notes, 2026-12-26
@@ -76,6 +79,20 @@ One day after the last review, and still no Search Console or Bing export, so no
 - Text a friend: large publishers fill the results for reconnecting with old friends. Only messages by situation, tied to a time and place, would add anything.
 - Sameness: one agent post is live, too few to judge. "Which apps" is close to it in subject and could repeat its table. Lead with which app suits which reader.
 - Nothing dropped: no topic has enough data to judge yet.
+
+## Research notes, 2027-01-02
+
+Leads for the writer, not evidence. Open every page again before citing it. No search volumes were seen, so demand is unmeasured.
+
+- Order of the top two is unchanged: friends in a city, then the short trip home.
+- Friends in a city: do not build it around a Facebook city filter. An [Adweek article](https://www.adweek.com/digital/facebook-removes-options-to-filter-friends-by-city-but-some-alternatives-exist/), with no date shown, says the friends page lost that filter. Other guides in the results say a city filter exists in search, and no Facebook help page turned up. Leave Facebook steps out unless its help pages confirm them. Lead with phone contacts and asking people directly.
+- Short trip home: one search for how to tell several friends about one visit found only general group-planning tips. The angle holds.
+- Text a friend: in a [2024 paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC11332216/), Aknin and Sandstrom ran 7 studies. In the last one (194 people), 53% messaged an old friend after first spending 3 minutes messaging current friends or acquaintances, against 31% without that warm-up. It covered friends people wanted back in touch with, not ones they had fallen out with.
+- Nearby right now: new. Searches for dropping by and last-minute invitations returned etiquette opinion, such as this [2024 article](https://www.odt.co.nz/lifestyle/magazine/it-okay-drop-unannounced), which splits on unannounced visits and gives no message to send. A [British Psychological Society summary](https://www.bps.org.uk/research-digest/feel-free-say-no) of work by Givi and Kirk says people overestimate how much a declined invitation bothers the person who asked. Read the original study first.
+- "We should hang out": new, and takes in the canceled plans topic. General friendship guides fill the results (titles and excerpts only), so the post needs replies to copy, not tips.
+- Walk instead of drinks: new. Results are mostly lists of alcohol-free ideas (titles and excerpts only). One is an opinion piece by someone who dislikes walk invitations, so cover that friend too.
+- Friend in town: kept last. Advice columns have taken close versions of this question (titles and excerpts only), so the earlier reason to drop it no longer applies.
+- "Say no" now follows two meetup topics, so privacy posts stay spread out.
 
 ## Queries to watch
 
